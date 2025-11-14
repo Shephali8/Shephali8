@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Shephali 👋  
+**Data Analyst | Python • SQL • Power BI • Generative AI**
 
-<!--
-**Shephali8/Shephali8** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub portfolio. I specialize in data analysis, automation, dashboarding, and AI-assisted analytics. I enjoy solving business problems with clean, structured, outcome-focused analytics.
 
-Here are some ideas to get you started:
+## 🔍 Featured Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📊 Sales Insights Dashboard  
+End-to-end sales analytics pipeline using Python, SQL, and Power BI.  
+➡️ Repo: [Sales-Insights-Dashboard](https://github.com/Shephali8/Sales-Insights-Dashboard)
+
+### 💸 Dynamic Pricing Strategy – Cult.Fit  
+Internship project analyzing demand patterns and proposing dynamic pricing rules.  
+➡️ Repo: [Dynamic-Pricing-Strategy-CultFit](https://github.com/Shephali8/Dynamic-Pricing-Strategy-CultFit)
+
+### 🛠️ Data Validation Automation – Wipro  
+Automation scripts for QA validation, schema checks, reconciliation & dashboards.  
+➡️ Repo: [Data-Validation-Automation-Wipro](https://github.com/Shephali8/Data-Validation-Automation-Wipro)
+
+## 🧰 Tech Stack
+- **Python:** Pandas, NumPy, Matplotlib, Seaborn  
+- **SQL:** MySQL / SQL Server (queries & validation)  
+- **Visualization:** Power BI  
+- **Tools:** Excel, Git/GitHub, Jupyter Notebook  
+- **AI Tools:** ChatGPT, Copilot (for assisted code & automation)
+
+## 📫 Connect with Me
+🔗 LinkedIn: www.linkedin.com/in/shephalisamadhiya  
